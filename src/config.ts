@@ -26,16 +26,9 @@ export const siteConfig = {
   ],
   projects: [
     {
-      name: "Authorization System Enhancement PoC",
-      client: "Samsung Card",
-      dateRange: "September 2026 - Present",
-      description:
-        "Reviewed and structured the authorization system architecture, consolidating application, database, middleware, and infrastructure configurations for the PoC.",
-    },
-    {
       name: "Sustainable Growth and Information Strategy Planning Consulting",
       client: "Korea Software Financial Cooperative",
-      dateRange: "July 2026 - August 2026",
+      dateRange: "July 2026 - September 2026",
       description:
         "Formulated an integrated master plan for VISION 2040 and next-generation digital transformation, establishing strategic growth initiatives and data-driven AX execution roadmaps.",
     },
