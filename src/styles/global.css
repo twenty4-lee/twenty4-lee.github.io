@@ -339,6 +339,8 @@ a:hover {
 }
 
 .entry-date {
+  display: flex;
+  flex-direction: column;
   margin: 0.08rem 0 0;
   padding-left: 0.65rem;
   border-left: 2px solid #a8c7d3;
@@ -588,13 +590,12 @@ a:hover {
   }
 
   .entry-date {
+    flex-direction: row;
+    gap: 0.28rem;
     grid-column: 1 / -1;
     margin-bottom: 0.52rem;
     font-size: 0.78rem;
-  }
-
-  .date-range-break {
-    display: none;
+    white-space: nowrap;
   }
 
   .experience-entry .brand-mark,
